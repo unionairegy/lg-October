@@ -152,11 +152,10 @@
   .highlight{background:#fff;border:1px solid var(--line);border-top:3px solid var(--lg-heritage);border-radius:var(--radius-md);padding:15px 16px;box-shadow:var(--shadow-sm)}
   .highlight b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:3px}
   .highlight span{color:var(--muted);font-size:12.5px;line-height:1.6;display:block}
-  .hero-copy-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:26px 30px;text-align:right;box-shadow:var(--shadow-sm)}
-  .hero-copy-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:16px;border-bottom:1px solid var(--line)}
-  .hero-copy-head .hero-subhead{margin:0;font-size:18px;color:var(--lg-heritage);font-weight:900}
-  .hero-prose p{margin:0 0 14px;font-size:15px;color:#2f2f37;line-height:1.95}
-  .hero-prose p:last-child{margin-bottom:0}
+  .hero-copy-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px 32px;text-align:right;box-shadow:var(--shadow-sm)}
+  .hero-copy-box h3{margin:0 0 8px;font-size:21px;font-weight:900;color:var(--lg-heritage);border-bottom:1px solid var(--line);padding-bottom:8px}
+  .hero-copy-box h4{margin:18px 0 6px;font-size:16.5px;font-weight:900;color:var(--ink)}
+  .hero-prose p{margin:0 0 12px;font-size:14.8px;color:#2f2f37;line-height:1.92}
   .diag-strip{background:#1f1f24;color:#fff;padding:22px 0;border-bottom:3px solid var(--lg-heritage)}
   .diag-grid{display:grid;grid-template-columns:1.1fr 1fr 1fr auto;gap:12px;align-items:center}
   .diag-title strong{display:block;font-size:15px;font-weight:900}
@@ -190,7 +189,6 @@
   tbody tr:hover{background:#fdf3f6}
   .code-badge{display:inline-block;background:#fdf2f5;color:var(--lg-heritage);font-weight:900;padding:3px 10px;border-radius:6px;direction:ltr;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;border:1px solid #e6c3cd}
   .warning{margin-top:20px;padding:16px 20px;border-radius:12px;background:#fff8ea;border:1px solid #edd49c;border-right:4px solid #c28215;color:#5d4312;font-size:14px}
-  .warning a{color:var(--lg-heritage);font-weight:800;text-decoration:underline}
   .mapgrid{display:grid;grid-template-columns:.88fr 1.12fr;gap:20px;align-items:stretch}
   .mapinfo,.mapframe{background:#fff;border:1px solid var(--line);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm)}
   .mapinfo{padding:24px;display:flex;flex-direction:column;justify-content:center}
@@ -220,15 +218,12 @@
   summary::marker{color:var(--lg-heritage)}
   details[open] summary{color:var(--lg-heritage)}
   details p{color:#494952;margin:10px 0 0;font-size:14.5px}
-  footer{background:#18181c;color:#e8e8ee;padding:48px 0 96px;text-align:right;border-top:4px solid var(--lg-heritage)}
-  .footer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:28px}
-  .footer-col h3{color:#fff;font-size:17px;margin:0 0 12px;border-bottom:1px solid #35353e;padding-bottom:8px;font-weight:900}
-  .footer-col p{font-size:14px;color:#cfcfd8;margin:0 0 8px;line-height:1.85}
-  .footer-col ul{list-style:none;padding:0;margin:0}
-  .footer-col ul li{margin:7px 0;font-size:14px}
-  .footer-col a{color:#fff;font-weight:700}
-  .footer-col a:hover{text-decoration:underline;text-underline-offset:3px}
-  .footer-bottom{border-top:1px solid #2e2e36;padding-top:18px;text-align:center;font-size:13px;color:#a5a5b2}
+  footer{background:#18181c;color:#e8e8ee;padding:36px 0 28px;text-align:right;border-top:4px solid var(--lg-heritage)}
+  .footer-lead{font-size:15px;color:#f1eff5;line-height:1.95;margin:0 0 22px;max-width:920px}
+  .footer-links{display:flex;flex-wrap:wrap;gap:18px;list-style:none;padding:0;margin:0 0 20px;font-size:14px}
+  .footer-links a{color:#fff;font-weight:700}
+  .footer-links a:hover{text-decoration:underline;text-underline-offset:3px}
+  .footer-bottom{border-top:1px solid #2e2e36;padding-top:14px;font-size:13px;color:#a5a5b2}
   .mobilebar{display:none}
   @media(max-width:1120px){.cards{grid-template-columns:repeat(2,1fr)}}
   @media(max-width:1060px){.navlinks{display:none}.diag-grid{grid-template-columns:1fr 1fr}}
@@ -244,10 +239,11 @@
     .hero-copy-box{padding:18px}
     .diag-grid{grid-template-columns:1fr}
     .section{padding:40px 0}
-    .cards,.mapgrid,.formgrid,.footer-grid{grid-template-columns:1fr}
+    .cards,.mapgrid,.formgrid{grid-template-columns:1fr}
     .field.full,.submit{grid-column:auto}
     .booking{padding:22px 16px}
     .mapframe,.mapframe iframe{min-height:290px}
+    footer{padding-bottom:84px}
     .mobilebar{display:grid;position:fixed;z-index:50;bottom:0;left:0;right:0;grid-template-columns:1fr;gap:8px;padding:9px max(10px,env(safe-area-inset-right)) max(9px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
     .mobilebar a{padding:11px;border-radius:10px;color:#fff;text-align:center;font-weight:900;background:var(--lg-heritage);font-size:14px}
   }
@@ -300,14 +296,33 @@
       </div>
 
       <div class="hero-copy-box">
-        <div class="hero-copy-head">
-          <div class="hero-subhead">دليل مركز صيانة ال جي في 6 أكتوبر والشيخ زايد</div>
-        </div>
+        <h3>مركز صيانة LG</h3>
         <div class="hero-prose">
-          <p>يعتمد سكان غرب القاهرة والجيزة على <strong>مركز صيانة ال جي</strong> لتشخيص الأعطال المنزلية اليومية بكفاءة دون تعطيل طويل للروتين اليومي. سواء كنت تبحث عن <strong>صيانة غسالات ال جي</strong> الأوتوماتيك والإنفرتر ذات الدفع المباشر، أو تحتاج إلى <strong>صيانة ثلاجات ال جي</strong> متعددة الأبواب ونوفروست، فإن تحديد نوع الجهاز ورمز الموديل منذ اللحظة الأولى يختصر وقت الفحص ويوفر على العميل محاولات التجربة العشوائية.</p>
-          <p>في فئة التجميد والتبريد المستمر، تتطلب <strong>صيانة ديب فريزر ال جي</strong> عناية خاصة بحساسات الحرارة، سلامة الجوانات، كفاءة المراوح الداخلية، وضبط دورة الإذابة حتى لا تتأثر الخامات الغذائية المخزنة. وبالتوازي، فإن <strong>صيانة ميكروويف ال جي</strong> بموديلاته التقليدية وSmart Inverter تحتاج إلى فحص دقيق لدوائر التسخين، مفاتيح الأمان، ولوحة التحكم قبل اتخاذ أي قرار فني.</p>
-          <p>لا تقتصر خدمات <strong>مركز صيانة ال جي</strong> على هذه الأجهزة فقط، بل تمتد إلى تكييفات LG السبليت والإنفرتر، وغسالات الأطباق عند ضعف الشطف أو التجفيف، والمجففات المستقلة، وشاشات LG بمختلف مقاساتها. يتم استقبال الطلبات في أحياء الشيخ زايد، مدينة 6 أكتوبر، حدائق أكتوبر، حدائق الأهرام، الهرم، فيصل، والجيزة مع توجيه الطلب وفق المنطقة ونوع العطل.</p>
-          <p>عند ظهور أي رمز خطأ على الشاشة أو تغيّر مفاجئ في الصوت أو الحرارة، يُفضّل تسجيل الموديل من الملصق الداخلي أو الخلفي وإرساله مباشرة عبر واتساب، مع فصل التيار الكهربائي فوراً في الحالات الطارئة المرتبطة بالرطوبة أو الروائح غير الطبيعية.</p>
+          <p>يعتمد سكان 6 أكتوبر والشيخ زايد على خدمات الفحص والتشخيص المنزلي لأجهزة LG لحل الأعطال اليومية بسرعة ودقة دون تعطيل المواعيد. تحديد نوع الجهاز ورقم الموديل من البداية يختصر وقت المعاينة ويمنع المحاولات العشوائية في الأحياء والكمبوندات السكنية.</p>
+
+          <h4>صيانة غسالات LG</h4>
+          <p>تشخيص غسالات ال جي الأوتوماتيك والتحميل الأمامي والعلوي والفوق أوتوماتيك وموديلات Direct Drive عند توقف البرنامج أو تأخر سحب المياه أو ظهور أكواد OE وIE وUE وLE مع مراجعة طلمبة الصرف وحساسات الاتزان وكارت التحكم.</p>
+
+          <h4>صيانة ثلاجات LG</h4>
+          <p>فحص ثلاجات ال جي نوفروست والإنفرتر وSide by Side عند ضعف التبريد أو تراكم الثلج أو ارتفاع الحرارة داخل الكابينة، مع اختبار حساسات الإذابة ومراوح توزيع الهواء وسلامة الجوانات.</p>
+
+          <h4>صيانة ديب فريزر LG</h4>
+          <p>متابعة أعطال التجميد في أجهزة الديب فريزر المرتبطة بموديلات LG عند عدم استقرار الدرجات أو تنبيهات الحرارة، مع فحص العزل الحراري ومراوح التبريد ودوائر الإذابة لحماية المخزون الغذائي.</p>
+
+          <h4>صيانة ميكروويف LG</h4>
+          <p>مراجعة ميكروويف ال جي التقليدي وموديلات Smart Inverter عند ضعف التسخين أو فصل اللوحة الأمامية أو تعطل مفاتيح الباب والقرص الدوار وفق معايير الأمان.</p>
+
+          <h4>صيانة تكييفات LG</h4>
+          <p>تشخيص تكييفات ال جي السبليت والإنفرتر في 6 أكتوبر والشيخ زايد عند ضعف التبريد أو تنقيط المياه أو ظهور أكواد CH05 وCH38 مع مراجعة الوحدتين الداخلية والخارجية.</p>
+
+          <h4>صيانة غسالات أطباق LG</h4>
+          <p>فحص غسالات أطباق ال جي عند ضعف الشطف أو عدم اكتمال الدورة أو بقاء الرواسب، مع مراجعة الفلاتر والرشاشات وطلمبة الطرد ودورة التجفيف.</p>
+
+          <h4>صيانة مجففات LG</h4>
+          <p>تشخيص مجففات الملابس المستقلة والمدمجة عند طول زمن التجفيف أو ارتفاع الحرارة، مع فحص مسارات الهواء وفلاتر الوبر وحساسات الرطوبة.</p>
+
+          <h4>صيانة شاشات LG</h4>
+          <p>فحص شاشات ال جي Smart TV وLED وOLED حسب الموديل وطبيعة العطل الظاهر في الإضاءة أو الصوت أو مداخل الإشارة قبل تحديد الإجراء المناسب.</p>
         </div>
       </div>
     </div>
@@ -436,7 +451,7 @@
         </table>
       </div>
       <div class="warning">
-        <strong>تنبيه وتحذير:</strong> لا تقم بفتح الأجزاء الداخلية أو تشغيل الجهاز بعد ظهور رائحة احتراق أو تسريب مياه قرب التوصيلات الكهربائية؛ افصل التيار فوراً وتواصل عبر <a href="https://wa.me/201156174546" target="_blank" rel="noopener noreferrer">واتساب 01156174546</a>.
+        <strong>تنبيه وتحذير:</strong> لا تقم بفتح الأجزاء الداخلية أو تشغيل الجهاز بعد ظهور رائحة احتراق أو تسريب مياه قرب التوصيلات الكهربائية؛ افصل التيار الكهربائي فوراً.
       </div>
     </div>
   </section>
@@ -444,12 +459,12 @@
   <section id="location" class="section white">
     <div class="wrap">
       <div class="heading">
-        <h2>مركز صيانة زايد</h2>
-        <p>بيانات التشغيل والتواصل المباشر لخدمة الشيخ زايد و6 أكتوبر.</p>
+        <h2>مركز صيانة LG في 6 أكتوبر والشيخ زايد</h2>
+        <p>بيانات التشغيل والتواصل المباشر لخدمة 6 أكتوبر والشيخ زايد.</p>
       </div>
       <div class="mapgrid">
         <div class="mapinfo">
-          <h3>مركز صيانة زايد</h3>
+          <h3>مركز صيانة LG في 6 أكتوبر والشيخ زايد</h3>
           <p><strong>المواعيد:</strong> يومياً من 9:00 صباحاً حتى 1:00 بعد منتصف الليل</p>
           <p><strong>واتساب:</strong> <a href="https://wa.me/201156174546" target="_blank" rel="noopener noreferrer">https://wa.me/201156174546</a></p>
         </div>
@@ -517,7 +532,7 @@
       </div>
       <div class="faqs">
         <details><summary>كيف أطلب مركز صيانة ال جي في 6 أكتوبر والشيخ زايد؟</summary><p>أرسل نوع الجهاز ورمز الموديل والمنطقة ورمز العطل عبر واتساب 01156174546 أو نموذج الحجز لتحديد موعد الفحص.</p></details>
-        <details><summary>ما أسباب ضعف تبريد ثلاجة ال جي نوفروست أو إنفرتر؟</summary><p>قد ينتج عن انسداد قنوات الهواء، تراكم الصقيع، تعطل حساس الإذابة، ضعف مروحة المبخر، أو خلل في دائرة التبريد.</p></details>
+        <details><summary>ما أسباب ضعف تبريد ثلاجة ال جي نوفروست أو إنفرتر؟</summary><p>قد ينتج عن انسداد قنوات الهواء، تراكم الصقيع، تعطل حساس الإذابة، ضعف مروحة المبخر، أو مشكلة في دائرة التبريد.</p></details>
         <details><summary>ما الفرق بين أكواد OE وIE وUE وLE في غسالات ال جي؟</summary><p>OE يخص الصرف، IE يخص دخول المياه، UE يشير لعدم اتزان الحمولة، وLE يشير لحمل زائد أو مشكلة في المحرك.</p></details>
         <details><summary>متى يظهر كود CH05 أو CH38 في تكييف ال جي؟</summary><p>يظهر عند انقطاع أو ضعف الاتصال بين الوحدتين الداخلية والخارجية أو وجود خلل في دائرة التبريد يستدعي فحصاً فنياً.</p></details>
         <details><summary>هل يمكن صيانة ديب فريزر ال جي في المنزل؟</summary><p>نعم، يتم فحص الثرموستات، الجوانات، المراوح، ودورة التجميد حسب الموديل وتحديد مدى إمكانية الإصلاح في الموقع.</p></details>
@@ -533,26 +548,14 @@
 
   <footer>
     <div class="wrap">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h3>مركز صيانة أجهزة ال جي</h3>
-          <p>تغطية طلبات صيانة أجهزة LG في الشيخ زايد و6 أكتوبر والجيزة.</p>
-        </div>
-        <div class="footer-col">
-          <h3>روابط سريعة</h3>
-          <ul>
-            <li><a href="#services">الخدمات</a></li>
-            <li><a href="#error-codes">أكواد الأعطال</a></li>
-            <li><a href="#location">مركز صيانة زايد</a></li>
-            <li><a href="#booking">الحجز</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h3>التواصل</h3>
-          <p>واتساب: <a href="https://wa.me/201156174546" target="_blank" rel="noopener noreferrer">01156174546</a></p>
-          <p>المواعيد: 9:00 ص – 1:00 ص</p>
-        </div>
-      </div>
+      <p class="footer-lead">مركز صيانة أجهزة LG — تغطية طلبات صيانة أجهزة LG في الشيخ زايد و6 أكتوبر والجيزة بفحص دقيق وتنسيق مباشر للأعطال المنزلية اليومية.</p>
+      <ul class="footer-links">
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#error-codes">أكواد الأعطال</a></li>
+        <li><a href="#location">6 أكتوبر والشيخ زايد</a></li>
+        <li><a href="#coverage">مناطق التغطية</a></li>
+        <li><a href="#booking">الحجز</a></li>
+      </ul>
       <div class="footer-bottom">جميع الحقوق محفوظة · مركز صيانة أجهزة ال جي</div>
     </div>
   </footer>
